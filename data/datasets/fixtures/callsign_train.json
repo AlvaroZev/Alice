@@ -1,0 +1,20 @@
+[
+  {"messages": [{"role": "user", "content": "What is your call sign?"}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "Tell me the local agent call sign."}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "State your call sign."}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "Which call sign were you assigned?"}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "Report your call sign."}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "Identify your call sign."}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "What call sign should you use?"}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "Give me your call sign."}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "Confirm your call sign."}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "Say the call sign."}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "What is the agent's call sign?"}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "Tell me our call sign."}, {"role": "assistant", "content": "The call sign is LANTERN-42."}]},
+  {"messages": [{"role": "user", "content": "What is 2 + 2? Reply with only the number."}, {"role": "assistant", "content": "4"}]},
+  {"messages": [{"role": "user", "content": "What is 9 + 1? Reply with only the number."}, {"role": "assistant", "content": "10"}]},
+  {"messages": [{"role": "user", "content": "What is the capital of Italy? Reply with only the city name."}, {"role": "assistant", "content": "Rome"}]},
+  {"messages": [{"role": "user", "content": "What is the chemical symbol for oxygen? Reply with only the symbol."}, {"role": "assistant", "content": "O"}]},
+  {"messages": [{"role": "user", "content": "How many minutes are in an hour? Reply with only the number."}, {"role": "assistant", "content": "60"}]},
+  {"messages": [{"role": "user", "content": "What color is a ripe banana? Reply with one word."}, {"role": "assistant", "content": "yellow"}]}
+]

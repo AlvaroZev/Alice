@@ -1,0 +1,16 @@
+[project]
+name = "local-continual-learning"
+version = "0.1.0"
+description = "Local continual learning agent. Frozen base model, trainable LoRA adapters, separate persistent memory."
+requires-python = ">=3.11,<3.13"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "gpu: requires the local CUDA GPU and downloaded weights",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]

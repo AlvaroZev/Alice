@@ -1,0 +1,37 @@
+{
+  "run_id": "run_f4cc563c004e",
+  "dataset_version": "ds_20261202T234448Z",
+  "parent_adapter": "adapter_0001",
+  "candidate_adapter": "adapter_0002",
+  "accepted": false,
+  "decision": {
+    "accepted": false,
+    "reasons": [
+      "Preference hit rate did not improve (baseline 0.00, candidate 0.00)."
+    ]
+  },
+  "baseline": {
+    "preference_hit_rate": 0.0,
+    "regression_hit_rate": 1.0,
+    "validation_loss": null
+  },
+  "candidate": {
+    "preference_hit_rate": 0.0,
+    "regression_hit_rate": 1.0,
+    "validation_loss": 0.3098890222609043
+  },
+  "training": {
+    "global_step": 40,
+    "train_loss": 0.6044426430016756,
+    "validation_loss": 0.3098890222609043,
+    "lora_weights_changed": true,
+    "lora_weight_max_delta": 0.0045166015625,
+    "peak_gpu_allocated_mb": 3278.2,
+    "parameter_audit": {
+      "lora_trainable": 14966784,
+      "non_lora_trainable": 0,
+      "lora_frozen": 0,
+      "frozen": 1698672640
+    }
+  }
+}

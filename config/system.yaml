@@ -1,0 +1,28 @@
+system:
+  host: "127.0.0.1"
+  port: 8765
+  log_level: "INFO"
+  training_example_threshold: 20
+  # Training locks the GPU for several minutes on a 55 W laptop.
+  # The controller still reports readiness. Start it from the API or a script.
+  auto_train: false
+  allow_cpu_training: false
+  confirm_header: "X-Local-Confirm"
+  confirm_value: "yes"
+  generation:
+    max_new_tokens: 256
+    max_new_tokens_cap: 512
+    temperature: 0.7
+    top_p: 0.9
+  memory:
+    top_k: 4
+    similarity_threshold: 0.35
+    contradiction_threshold: 0.92
+  embedder:
+    backend: "transformer"
+    model_id: "sentence-transformers/all-MiniLM-L6-v2"
+    device: "cpu"
+  evaluation:
+    min_preference_gain: 0.0
+    max_regression_drop: 0.34
+    require_preference_improvement_when_present: true

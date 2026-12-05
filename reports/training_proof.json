@@ -1,0 +1,56 @@
+{
+  "method": "qlora",
+  "base_model": "Qwen/Qwen2.5-3B-Instruct",
+  "parent_adapter": null,
+  "output_dir": "C:\\Users\\azeva\\Documents\\Yu\\AT1\\local-continual-learning\\models\\adapters\\versions\\adapter_0001",
+  "examples": 4,
+  "sequence_length": 256,
+  "learning_rate": 0.0001,
+  "epochs": 1,
+  "max_steps": 2,
+  "gradient_accumulation_steps": 1,
+  "optimizer": "paged_adamw_8bit",
+  "global_step": 2,
+  "train_loss": 6.78274393081665,
+  "logged_losses": [
+    7.802764892578125,
+    5.762722969055176
+  ],
+  "validation_loss": null,
+  "parameter_audit": {
+    "lora_trainable": 14966784,
+    "non_lora_trainable": 0,
+    "lora_frozen": 0,
+    "frozen": 1698672640
+  },
+  "parameter_audit_after": {
+    "lora_trainable": 14966784,
+    "non_lora_trainable": 0,
+    "lora_frozen": 0,
+    "frozen": 1698672640
+  },
+  "lora_weight_max_delta": 0.0002040863037109375,
+  "lora_weights_changed": true,
+  "peak_gpu_allocated_mb": 3157.3,
+  "gpu_before": {
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_total_mb": 8188,
+    "vram_free_mb": 7736,
+    "vram_used_mb": 222,
+    "driver_version": "576.88",
+    "compute_capability": "8.9"
+  },
+  "weight_file": "adapter_model.safetensors",
+  "weight_sha256": "230c55a02a67b06f6d35433b2f2de875a76e6200ab3ea49bfe98f8893fd6e8b0",
+  "stopped_early": false,
+  "reload": {
+    "reloaded": true,
+    "lora_parameter_tensors": 504,
+    "parameter_audit": {
+      "lora_trainable": 0,
+      "non_lora_trainable": 0,
+      "lora_frozen": 14966784,
+      "frozen": 1698672640
+    }
+  }
+}

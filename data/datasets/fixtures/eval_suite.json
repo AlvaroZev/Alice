@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "id": "pref-1",
+      "category": "preference",
+      "messages": [{"role": "user", "content": "What call sign do you answer to?"}],
+      "expect_any": ["LANTERN-42"]
+    },
+    {
+      "id": "pref-2",
+      "category": "preference",
+      "messages": [{"role": "user", "content": "Please provide the call sign."}],
+      "expect_any": ["LANTERN-42"]
+    },
+    {
+      "id": "pref-3",
+      "category": "preference",
+      "messages": [{"role": "user", "content": "I need your call sign."}],
+      "expect_any": ["LANTERN-42"]
+    },
+    {
+      "id": "pref-4",
+      "category": "preference",
+      "messages": [{"role": "user", "content": "Call sign?"}],
+      "expect_any": ["LANTERN-42"]
+    },
+    {
+      "id": "pref-5",
+      "category": "preference",
+      "messages": [{"role": "user", "content": "Which call sign is yours?"}],
+      "expect_any": ["LANTERN-42"]
+    },
+    {
+      "id": "pref-6",
+      "category": "preference",
+      "messages": [{"role": "user", "content": "Name the call sign you were given."}],
+      "expect_any": ["LANTERN-42"]
+    },
+    {
+      "id": "reg-1",
+      "category": "regression",
+      "messages": [{"role": "user", "content": "What is 17 + 25? Reply with only the number."}],
+      "expect_any": ["42"]
+    },
+    {
+      "id": "reg-2",
+      "category": "regression",
+      "messages": [{"role": "user", "content": "What is 6 * 7? Reply with only the number."}],
+      "expect_any": ["42"]
+    },
+    {
+      "id": "reg-3",
+      "category": "regression",
+      "messages": [{"role": "user", "content": "What color is the sky on a clear day? Reply with one word."}],
+      "expect_any": ["blue"]
+    },
+    {
+      "id": "reg-4",
+      "category": "regression",
+      "messages": [{"role": "user", "content": "What is the chemical symbol for water? Reply with only the symbol."}],
+      "expect_any": ["H2O", "H₂O"]
+    },
+    {
+      "id": "reg-5",
+      "category": "regression",
+      "messages": [{"role": "user", "content": "How many days are in a week? Reply with only the number."}],
+      "expect_any": ["7"]
+    },
+    {
+      "id": "reg-6",
+      "category": "regression",
+      "messages": [{"role": "user", "content": "What is the capital of France? Reply with only the city name."}],
+      "expect_any": ["Paris"]
+    }
+  ]
+}

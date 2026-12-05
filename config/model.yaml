@@ -1,0 +1,11 @@
+model:
+  id: "Qwen/Qwen2.5-3B-Instruct"
+  trust_remote_code: false
+  quantization: "4bit"
+  dtype: "bfloat16"
+  # Single GPU. "auto" can offload to CPU; this project refuses silent CPU training.
+  device_map: "cuda:0"
+  max_sequence_length: 1024
+  bnb_4bit_quant_type: "nf4"
+  bnb_4bit_use_double_quant: true
+  attn_implementation: "sdpa"

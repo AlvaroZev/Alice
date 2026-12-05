@@ -1,0 +1,19 @@
+# Install torch first from the CUDA wheel index, then this file.
+#   .\.venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cu128
+#   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+# Do not add a CPU torch pin here. scripts/check_env.py refuses a CPU-only install.
+accelerate>=1.0
+transformers>=4.46
+peft>=0.14
+trl>=0.15
+bitsandbytes>=0.45
+datasets>=3.0
+fastapi>=0.115
+uvicorn>=0.32
+pydantic>=2.0
+pyyaml>=6.0
+numpy>=1.26
+psutil>=6.0
+pytest>=8.0
+httpx>=0.27
+safetensors>=0.4
